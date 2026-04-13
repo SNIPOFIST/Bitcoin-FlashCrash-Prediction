@@ -1,0 +1,17 @@
+# Core modeling & data (BTC_Vader.ipynb, CSV workflows)
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+torch>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+
+# Sentiment pipelines (notebooks)
+transformers>=4.30.0
+vaderSentiment>=3.3.2
+
+# Optional: Data_Loading notebook GPU sections use RAPIDS (cuml/cupy).
+# Install only if you run those cells on a CUDA machine with RAPIDS.
+# cupy-cuda12x
+# cuml-cu12
